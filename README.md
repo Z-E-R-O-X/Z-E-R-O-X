@@ -17,9 +17,9 @@
 
 ## Sobre mí
 
-Ingeniero Informático especializado en **desarrollo backend**, con sistemas en producción
-para clientes reales: una plataforma SaaS multi-tenant, software de gestión hotelera en
-operación diaria y aplicaciones web a medida.
+Ingeniero Informático especializado en **desarrollo backend**. He construido desde una
+plataforma SaaS multi-tenant hasta software de gestión hotelera que un cliente usa a diario,
+pasando por automatizaciones y aplicaciones web a medida.
 
 - Trabajo con **NestJS, PHP 8, Angular y C#** sobre arquitecturas MVC y APIs REST.
 - Respondo por el ciclo completo: modelado de datos, desarrollo, seguridad, despliegue y soporte.
@@ -73,6 +73,16 @@ operación diaria y aplicaciones web a medida.
 
 ## Proyectos destacados
 
+### 🔄 [WooCommerce ↔ SQLite Sync](https://github.com/Z-E-R-O-X/woocommerce-sqlite-sync) · Python
+
+Sincronización bidireccional entre el sistema local de una tienda y su e-commerce en
+WooCommerce. Propaga automáticamente productos, inventario y ventas entre dos bases de datos
+independientes, eliminando la carga manual de información y los errores que traía. Incluye
+búsqueda automática de imágenes e interfaz de escritorio. Desarrollado durante mi práctica
+profesional y puesto en uso por la empresa.
+
+`Python` · `SQLite` · `WooCommerce` · `Tkinter`
+
 ### 📡 [Monitor WiFi](https://github.com/Z-E-R-O-X/wifi-monitor) · Python
 
 Panel web local para supervisar y gestionar una red WiFi, escrito en **Python usando solo la
@@ -93,23 +103,13 @@ en PDF.
 
 `PHP` · `MVC` · `MySQL` · `PayU` · `QR` · `PDF`
 
-### 🔄 [WooCommerce ↔ SQLite Sync](https://github.com/Z-E-R-O-X/woocommerce-sqlite-sync) · Python
-
-Sincronización bidireccional entre el sistema local de una tienda y su e-commerce en
-WooCommerce. Propaga automáticamente productos, inventario y ventas entre dos bases de datos
-independientes, eliminando la carga manual de información. Desarrollado durante mi práctica
-profesional.
-
-`Python` · `SQLite` · `WooCommerce` · `Tkinter`
-
 ---
 
-## Trabajo comercial
+## Proyectos con código privado
 
-Estos proyectos están en producción con clientes reales. **El código es privado**, pero el
-producto se puede ver:
+El repositorio no es público, pero el trabajo sí se puede ver.
 
-### 🏨 HZX24 — Plataforma hotelera multi-tenant (SaaS) · [app.devcodeline.com](https://app.devcodeline.com)
+### 🏨 HZX24 — Plataforma hotelera multi-tenant (SaaS)
 
 Administra varias empresas, hoteles y sedes de forma independiente desde una misma instalación,
 con planes de suscripción y control de acceso por plan. API REST en **NestJS 11 con TypeORM y
@@ -123,21 +123,21 @@ con CDN propia y despliegue continuo con **GitHub Actions**.
 
 `Angular 21` · `NestJS 11` · `TypeORM` · `MySQL 8` · `Socket.io` · `Cloudflare R2`
 
+> **Pruébalo:** [app.devcodeline.com](https://app.devcodeline.com)
+>
+> | Usuario | Contraseña | Rol |
+> |---|---|---|
+> | `DemoHZX` | `Demo123` | Administrador |
+>
+> Entorno de demostración: los datos pueden reiniciarse periódicamente. No ingreses información
+> personal real.
+
 ### 🛎️ Hotel Casa del Sol — Sistema de gestión hotelera
 
 Aplicación de escritorio en **C# (.NET, WinForms)** para un hotel de tres sedes administradas
 desde una sola recepción. Check-in y check-out, calendario de reservas, productos e inventario,
 clientes, créditos y abonos. Facturación automática al cierre de turno enviada por correo a la
 gerencia, reportes con gráficas e integración con **WhatsApp** para confirmar reservas con los
-huéspedes. En operación diaria desde 2025.
+huéspedes. **En operación diaria con el cliente desde 2025.**
 
 `C# .NET` · `WinForms` · `MySQL` · `WhatsApp API`
-
----
-
-## Estadísticas
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Z-E-R-O-X&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="Estadísticas de GitHub" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Z-E-R-O-X&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Lenguajes más usados" />
-</p>
